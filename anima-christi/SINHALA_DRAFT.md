@@ -1,31 +1,45 @@
-# Anima Christi: Sinhala subtitle draft
+# Anima Christi: Sinhala subtitles (for review)
 
-This is a line-by-line Sinhala translation, made for the subtitles. It is matched to the Latin and to the traditional English (both are centuries old and in the public domain).
+`anima-christi_latin-english-sinhala_720p.mp4` is the original video with a Sinhala line added under each Latin and English caption.
 
-**Please have the pastor check it.** If the congregation already prays an official Sinhala version, send that text instead and it will be used word for word.
+The Sinhala is **my own translation**, made line by line from the Latin and from the English shown in the video. I searched for an official Sinhala version of this prayer and did not find one online.
 
-| # | Latin | English | සිංහල (draft) |
-|---|---|---|---|
-| 1 | Anima Christi, sanctifica me. | Soul of Christ, sanctify me. | ක්‍රිස්තුස් වහන්සේගේ ආත්මය, මා පවිත්‍ර කරන සේක්වා. |
-| 2 | Corpus Christi, salva me. | Body of Christ, save me. | ක්‍රිස්තුස් වහන්සේගේ ශරීරය, මා ගළවන සේක්වා. |
-| 3 | Sanguis Christi, inebria me. | Blood of Christ, inebriate me. | ක්‍රිස්තුස් වහන්සේගේ ලේ, මා ප්‍රීතියෙන් පුරවන සේක්වා. |
-| 4 | Aqua lateris Christi, lava me. | Water from the side of Christ, wash me. | ක්‍රිස්තුස් වහන්සේගේ පැත්තෙන් ගැලූ ජලය, මා සෝදන සේක්වා. |
-| 5 | Passio Christi, conforta me. | Passion of Christ, strengthen me. | ක්‍රිස්තුස් වහන්සේගේ දුක් වින්දනය, මා ශක්තිමත් කරන සේක්වා. |
-| 6 | O bone Iesu, exaudi me. | O good Jesus, hear me. | යහපත් ජේසුනි, මට සවන් දෙන සේක්වා. |
-| 7 | Intra tua vulnera absconde me. | Within Thy wounds hide me. | ඔබ වහන්සේගේ තුවාල තුළ මා සඟවන සේක්වා. |
-| 8 | Ne permittas me separari a te. | Suffer me not to be separated from Thee. | ඔබ වහන්සේගෙන් මා වෙන් වන්නට ඉඩ නොදෙන සේක්වා. |
-| 9 | Ab hoste maligno defende me. | From the malicious enemy defend me. | දුෂ්ට සතුරාගෙන් මා ආරක්ෂා කරන සේක්වා. |
-| 10 | In hora mortis meae voca me. | In the hour of my death call me. | මාගේ මරණ මොහොතේ මා කැඳවන සේක්වා. |
-| 11 | Et iube me venire ad te, | And bid me come unto Thee, | ඔබ වහන්සේ වෙත පැමිණෙන්නට මට අණ කරන සේක්වා, |
-| 12 | Ut cum Sanctis tuis laudem te | That with Thy saints I may praise Thee | ඔබ වහන්සේගේ සාන්තුවරයන් සමඟ ඔබ වහන්සේට ප්‍රශංසා කරනු පිණිස, |
-| 13 | in saecula saeculorum. Amen. | For ever and ever. Amen. | සදාකාලයටම. ආමෙන්. |
+**Please have the pastor check the wording before sharing.** If the congregation already prays an established Sinhala version, send that text and it will replace this one word for word.
+
+| Latin (on screen) | English (on screen) | සිංහල (added) |
+|---|---|---|
+| Anima Christi, sanctifica me | Soul of Christ, sanctify me | ක්‍රිස්තුස් වහන්සේගේ ආත්මය, මා ශුද්ධ කළ මැනව |
+| Corpus Christi, salva me | Body of Christ, save me | ක්‍රිස්තුස් වහන්සේගේ ශරීරය, මා ගැළවුව මැනව |
+| Sanguis Christi, inebria me | Blood of Christ, inebriate me | ක්‍රිස්තුස් වහන්සේගේ රුධිරය, මා ප්‍රීතියෙන් පිරවුව මැනව |
+| Aqua lateris Christi, lava me | Water from the side of Christ, wash me | ක්‍රිස්තුස් වහන්සේගේ ඇළයෙන් ගැලූ ජලය, මා සේදුව මැනව |
+| Passio Christi, conforta me | Passion of Christ, strenghten me | ක්‍රිස්තුස් වහන්සේගේ දුක් විඳීම, මා ශක්තිමත් කළ මැනව |
+| O bone Jesu, exaudi me | O good Jesus, hear me | යහපත් යේසුස් වහන්ස, මට සවන් දුන මැනව |
+| Intra vulnera tua absconde me | Within Thy wounds, hide me | ඔබගේ තුවාල තුළ මා සැඟවුව මැනව |
+| Ne permittas a te me separari | Separated from Thee never let me be | ඔබගෙන් වෙන් වන්නට මට ඉඩ නොදුන මැනව |
+| Ab hoste maligno defende me | From the malignant enemy, defend me | දුෂ්ට සතුරාගෙන් මා ආරක්ෂා කළ මැනව |
+| In hora mortis meae voca me | At the hour of death call me | මාගේ මරණ මොහොතේ මා කැඳවුව මැනව |
+| Et iube me venire ad te, | To come to Thee, bid me, | ඔබ වෙතට එන්නට මට අණ කළ මැනව, |
+| Ut cum sanctis tuis laudem te | that I may praise Thee in the company of Thy Saints | ඔබගේ ශුද්ධවන්තයන් සමඟ ඔබට ප්‍රශංසා කරන පිණිස |
+| per infinita saecula saeculorum. Amen | for all eternity. Amen | සදාකාලයටම. ආමෙන් |
+
+The first four lines are the refrain, which appears four times in the video.
 
 ## Wording choices to confirm
-- **Line 3 ("inebria me"):** the literal word is "intoxicate". I used **ප්‍රීතියෙන් පුරවන** ("fill with joy"), as many translations do. An alternative is **මා උද්දාමයට පත් කරන**.
-- **Line 4 ("lateris", the side):** I used **පැත්තෙන්**. Some versions use **ඇළයෙන්** or **ඉළඇටයෙන්**.
-- **Line 6 ("bone Iesu"):** I used **යහපත් ජේසුනි**. Some Catholic prayer books use **කරුණාවන්ත ජේසුනි** or **සුචරිත ජේසුනි**.
+- **Christ and Jesus:** I used **ක්‍රිස්තුස් වහන්සේ** and **යේසුස් වහන්ස**. If your congregation says **ක්‍රිස්තුන් වහන්සේ** and **ජේසුනි** (the Catholic forms), it is a quick swap.
+- **Saints:** I used **ශුද්ධවන්තයන්**. The Catholic word is **සාන්තුවරයන්**.
+- **"inebria me":** the literal meaning is "intoxicate me". I used **මා ප්‍රීතියෙන් පිරවුව මැනව** ("fill me with joy"). A more literal option is **මා මත් කළ මැනව**.
+- **Prayer form:** the lines end in **…මැනව**, the traditional form used in Sinhala prayers such as the Lord's Prayer.
 
-## Plan once the video arrives
-- Match each Sinhala line to the timing of its Latin and English lines, using the same fade-in and fade-out.
-- Place the Sinhala below the English in a matching style, using the Noto Sans Sinhala font, which renders correctly.
-- Output the same video at its original size and quality, with the Sinhala added.
+## How the Sinhala was matched to the video
+- The Latin and English are part of the original picture. I measured when each of the 25 captions appears and disappears.
+- The Sinhala line uses the same timing. It appears letter by letter in random order with a soft glow, like the Latin and English, and fades out together with them. In my checks, it stays within about two frames (0.08 s) of the English.
+- It sits directly below the English, left- or right-aligned to match each caption, in the Noto Serif Sinhala font.
+- The picture is otherwise unchanged and the audio is the original, untouched.
+
+## Files
+- `anima-christi.si.srt`: the Sinhala lines as a plain caption file (for example, for YouTube captions).
+- `anima-christi.si.ass`: the styled, animated subtitle track that is burned into the video.
+- `caption_timings.json`: measured timing of each original caption.
+- `../scripts/ac_detect_captions.py`, `../scripts/ac_make_ass.py`: the scripts that measure the captions and build the Sinhala track.
+
+To change any wording: edit the text in `scripts/ac_make_ass.py`, re-run it, and re-encode. It takes about two minutes.
