@@ -33,7 +33,7 @@ The first four lines are the refrain, which appears four times in the video.
 ## How the Sinhala was matched to the video
 - The Latin and English are part of the original picture. I measured when each of the 25 captions appears and disappears.
 - The Sinhala line uses the same timing. It appears letter by letter in random order with a soft glow, like the Latin and English, and fades out together with them. In my checks, it stays within about two frames (0.08 s) of the English.
-- It sits directly below the English, left- or right-aligned to match each caption, in the Noto Serif Sinhala font.
+- It sits directly below the English, left- or right-aligned to match each caption, in the Noto Serif Sinhala font: slightly larger than the first version, extra bold and italic (the approved "style D").
 - The picture is otherwise unchanged and the audio is the original, untouched.
 
 ## Files
@@ -42,4 +42,4 @@ The first four lines are the refrain, which appears four times in the video.
 - `caption_timings.json`: measured timing of each original caption.
 - `../scripts/ac_detect_captions.py`, `../scripts/ac_make_ass.py`: the scripts that measure the captions and build the Sinhala track.
 
-To change any wording: edit the text in `scripts/ac_make_ass.py`, re-run it, and re-encode. It takes about two minutes.
+To change any wording: edit the text in `scripts/ac_make_ass.py`, re-run it with the style D settings (`39 1 676 0.7`: size, italic, vertical position, extra weight), and re-encode. It takes about two minutes.
