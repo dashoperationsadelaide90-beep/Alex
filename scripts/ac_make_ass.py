@@ -25,6 +25,9 @@ assert len(ORDER) == len(caps)
 FIN, FOUT = 1.45, 0.86
 XL, XR, Y = 132, 1150, 674
 SIZE = int(sys.argv[3]) if len(sys.argv) > 3 else 33
+ITALIC = int(sys.argv[4]) if len(sys.argv) > 4 else 0      # 1 = slanted like the English line
+Y = int(sys.argv[5]) if len(sys.argv) > 5 else Y
+HEAVY = float(sys.argv[6]) if len(sys.argv) > 6 else 0.0   # extra stroke weight in px (0 = normal bold)
 
 def ts(t):
     return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
@@ -38,7 +41,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Si,Noto Serif Sinhala,{SIZE},&H00FFFFFF,&H00FFFFFF,&H78000000,&H96000000,1,0,0,0,100,100,0,0,1,0.6,1.2,4,0,0,0,1
+Style: Si,Noto Serif Sinhala,{SIZE},&H00FFFFFF,&H00FFFFFF,{"&H00FFFFFF" if HEAVY else "&H78000000"},&H96000000,1,{-1 if ITALIC else 0},0,0,100,100,0,0,1,{HEAVY if HEAVY else 0.6},1.2,4,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
