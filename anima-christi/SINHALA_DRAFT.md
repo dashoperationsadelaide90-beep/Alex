@@ -12,7 +12,7 @@ The Sinhala is **my own translation**, made line by line from the Latin and from
 | Corpus Christi, salva me | Body of Christ, save me | ක්‍රිස්තුස් වහන්සේගේ ශරීරය, මා ගැළවුව මැනව |
 | Sanguis Christi, inebria me | Blood of Christ, inebriate me | ක්‍රිස්තුස් වහන්සේගේ රුධිරය, මා ප්‍රීතියෙන් පිරවුව මැනව |
 | Aqua lateris Christi, lava me | Water from the side of Christ, wash me | ක්‍රිස්තුස් වහන්සේගේ ඇළයෙන් ගැලූ ජලය, මා සේදුව මැනව |
-| Passio Christi, conforta me | Passion of Christ, strenghten me | ක්‍රිස්තුස් වහන්සේගේ දුක් විඳීම, මා ශක්තිමත් කළ මැනව |
+| Passio Christi, conforta me | Passion of Christ, strenghten me | ක්‍රිස්තුස් වහන්සේගේ දුක්ප්‍රාප්තිය, මා ශක්තිමත් කළ මැනව |
 | O bone Jesu, exaudi me | O good Jesus, hear me | යහපත් යේසුස් වහන්ස, මට සවන් දුන මැනව |
 | Intra vulnera tua absconde me | Within Thy wounds, hide me | ඔබගේ තුවාල තුළ මා සැඟවුව මැනව |
 | Ne permittas a te me separari | Separated from Thee never let me be | ඔබගෙන් වෙන් වන්නට මට ඉඩ නොදුන මැනව |
