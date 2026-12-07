@@ -19,14 +19,14 @@ The Sinhala is **my own translation**, made line by line from the Latin and from
 | Ab hoste maligno defende me | From the malignant enemy, defend me | දුෂ්ට සතුරාගෙන් මා ආරක්ෂා කළ මැනව |
 | In hora mortis meae voca me | At the hour of death call me | මාගේ මරණ මොහොතේ මා කැඳවුව මැනව |
 | Et iube me venire ad te, | To come to Thee, bid me, | ඔබ වෙතට එන්නට මට අණ කළ මැනව, |
-| Ut cum sanctis tuis laudem te | that I may praise Thee in the company of Thy Saints | ඔබගේ ශුද්ධවන්තයන් සමඟ ඔබට ප්‍රශංසා කරන පිණිස |
+| Ut cum sanctis tuis laudem te | that I may praise Thee in the company of Thy Saints | ඔබගේ සාන්තුවරයන් සමඟ ඔබට ප්‍රශංසා කරන පිණිස |
 | per infinita saecula saeculorum. Amen | for all eternity. Amen | සදාකාලයටම. ආමෙන් |
 
 The first four lines are the refrain, which appears four times in the video.
 
 ## Wording choices to confirm
 - **Christ and Jesus:** I used **ක්‍රිස්තුස් වහන්සේ** and **යේසුස් වහන්ස**. If your congregation says **ක්‍රිස්තුන් වහන්සේ** and **ජේසුනි** (the Catholic forms), it is a quick swap.
-- **Saints:** I used **ශුද්ධවන්තයන්**. The Catholic word is **සාන්තුවරයන්**.
+- **Saints:** now **සාන්තුවරයන්** (the Catholic word, chosen by you). The Protestant Bible word would be **ශුද්ධවන්තයන්**.
 - **"inebria me":** the literal meaning is "intoxicate me". I used **මා ප්‍රීතියෙන් පිරවුව මැනව** ("fill me with joy"). A more literal option is **මා මත් කළ මැනව**.
 - **Prayer form:** the lines end in **…මැනව**, the traditional form used in Sinhala prayers such as the Lord's Prayer.
 
