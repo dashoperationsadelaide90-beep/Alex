@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,TeX Gyre Pagella,76,&H0078C8F0,&H00F2F4F6,&H96000000,&HA0000000,0,1,0,0,100,100,0.6,0,1,1.4,1.6,5,20,20,20,1
+Style: Title,TeX Gyre Pagella,84,&H00F2F4F6,&H00F2F4F6,&H96000000,&HA0000000,0,0,0,0,100,100,1.5,0,1,1.2,1.6,5,20,20,20,1
+Style: Sub,TeX Gyre Pagella,50,&H00C8E0F0,&H00C8E0F0,&H96000000,&HA0000000,0,1,0,0,100,100,1.5,0,1,1.0,1.4,5,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:10.51,Title,,0,0,0,,{\pos(640,560)\fad(1400,900)}The Angel Gabriel from Heaven Came
+Dialogue: 0,0:00:02.20,0:00:10.51,Sub,,0,0,0,,{\pos(640,628)\fad(1400,900)}Basque carol  ·  words by Sabine Baring-Gould
+Dialogue: 0,0:00:11.01,0:00:27.04,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k160}{\kf37}The {\kf73}an{\kf36}gel {\kf73}Ga{\kf36}bri{\kf73}el {\kf37}from {\kf109}hea{\kf110}ven {\kf145}came,
+Dialogue: 0,0:00:11.01,0:00:27.04,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k926}{\kf37}His {\kf73}wings {\kf37}as {\kf73}drift{\kf37}ed {\kf74}snow, {\kf37}his {\kf184}eyes {\kf37}as {\kf146}flame;
+Dialogue: 0,0:00:27.19,0:00:49.89,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k80}{\kf37}“All {\kf74}hail,” {\kf37}said {\kf74}he, {\kf37}“thou {\kf74}low{\kf37}ly {\kf74}maid{\kf37}en {\kf223}Ma{\kf148}ry,
+Dialogue: 0,0:00:27.19,0:00:49.89,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k969}{\kf37}Most {\kf74}high{\kf37}ly {\kf75}fa{\kf37}voured {\kf112}la{\kf112}dy.” {\kf413}Glo{\kf38}ri{\kf275}a!
+Dialogue: 0,0:00:52.14,0:01:08.21,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k160}{\kf36}“For {\kf73}known {\kf36}a {\kf73}bless{\kf37}ed {\kf73}Mo{\kf37}ther {\kf110}thou {\kf110}shalt {\kf145}be,
+Dialogue: 0,0:00:52.14,0:01:08.21,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k929}{\kf37}All {\kf73}ge{\kf37}ne{\kf73}ra{\kf37}tions {\kf74}laud {\kf37}and {\kf184}ho{\kf37}nour {\kf147}thee,
+Dialogue: 0,0:01:08.36,0:01:31.08,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k80}{\kf37}Thy {\kf74}Son {\kf37}shall {\kf74}be {\kf37}Em{\kf74}ma{\kf37}nu{\kf74}el, {\kf37}by {\kf111}seers {\kf111}fore{\kf148}told,
+Dialogue: 0,0:01:08.36,0:01:31.08,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k970}{\kf37}Most {\kf75}high{\kf37}ly {\kf75}fa{\kf37}voured {\kf112}la{\kf112}dy.” {\kf413}Glo{\kf38}ri{\kf275}a!
+Dialogue: 0,0:01:33.33,0:01:49.40,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k160}{\kf36}Then {\kf73}gen{\kf36}tle {\kf73}Ma{\kf37}ry {\kf73}meek{\kf37}ly {\kf110}bowed {\kf110}her {\kf145}head,
+Dialogue: 0,0:01:33.33,0:01:49.40,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k929}{\kf37}“To {\kf73}me {\kf37}be {\kf74}as {\kf37}it {\kf74}plea{\kf37}seth {\kf184}God,” {\kf37}she {\kf147}said,
+Dialogue: 0,0:01:49.55,0:02:12.27,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k80}{\kf37}“My {\kf74}soul {\kf37}shall {\kf74}laud {\kf37}and {\kf74}mag{\kf37}ni{\kf74}fy {\kf37}His {\kf111}ho{\kf112}ly {\kf148}Name.”
+Dialogue: 0,0:01:49.55,0:02:12.27,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k970}{\kf37}Most {\kf75}high{\kf37}ly {\kf75}fa{\kf37}voured {\kf112}la{\kf112}dy. {\kf413}Glo{\kf38}ri{\kf275}a!
+Dialogue: 0,0:02:14.52,0:02:30.59,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k160}{\kf36}Of {\kf73}her, {\kf36}Em{\kf73}ma{\kf37}nu{\kf73}el, {\kf37}the {\kf110}Christ, {\kf110}was {\kf146}born
+Dialogue: 0,0:02:14.52,0:02:30.59,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k929}{\kf37}In {\kf74}Beth{\kf37}le{\kf74}hem, {\kf37}all {\kf74}on {\kf37}a {\kf184}Christ{\kf37}mas {\kf147}morn,
+Dialogue: 0,0:02:30.74,0:02:53.49,Lyric,,0,0,0,,{\pos(640,584)\fad(350,350)\k80}{\kf37}And {\kf74}Chris{\kf37}tian {\kf74}folk {\kf37}through{\kf74}out {\kf37}the {\kf74}world {\kf37}will {\kf111}e{\kf111}ver {\kf148}say:
+Dialogue: 0,0:02:30.74,0:02:53.49,Lyric,,0,0,0,,{\pos(640,664)\fad(350,350)\k970}{\kf37}“Most {\kf75}high{\kf37}ly {\kf75}fa{\kf37}voured {\kf112}la{\kf112}dy.” {\kf413}Glo{\kf38}ri{\kf278}a!
+Dialogue: 0,0:02:51.56,0:03:08.57,Lyric,,0,0,0,,{\pos(640,630)\fad(350,350)\k140}{\kf38}Most {\kf73}high{\kf37}ly {\kf75}fa{\kf38}voured {\kf116}la{\kf120}dy. {\kf500}Glo{\kf53}ri{\kf390}a!

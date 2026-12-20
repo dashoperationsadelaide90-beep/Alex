@@ -1,0 +1,1418 @@
+[
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "The",
+  "syllable": "The",
+  "t0": 12.61,
+  "t1": 12.975
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "angel",
+  "syllable": "an",
+  "t0": 12.975,
+  "t1": 13.703
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "angel",
+  "syllable": "gel",
+  "t0": 13.703,
+  "t1": 14.067
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "Gabriel",
+  "syllable": "Ga",
+  "t0": 14.067,
+  "t1": 14.795
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "Gabriel",
+  "syllable": "bri",
+  "t0": 14.795,
+  "t1": 15.159
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "Gabriel",
+  "syllable": "el",
+  "t0": 15.159,
+  "t1": 15.888
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "from",
+  "syllable": "from",
+  "t0": 15.888,
+  "t1": 16.253
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "heaven",
+  "syllable": "hea",
+  "t0": 16.253,
+  "t1": 17.348
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "heaven",
+  "syllable": "ven",
+  "t0": 17.348,
+  "t1": 18.444
+ },
+ {
+  "verse": 1,
+  "line": 1,
+  "word": "came",
+  "syllable": "came",
+  "t0": 18.444,
+  "t1": 19.893
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "His",
+  "syllable": "His",
+  "t0": 20.273,
+  "t1": 20.639
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "wings",
+  "syllable": "wings",
+  "t0": 20.639,
+  "t1": 21.372
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "as",
+  "syllable": "as",
+  "t0": 21.372,
+  "t1": 21.739
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "drifted",
+  "syllable": "drift",
+  "t0": 21.739,
+  "t1": 22.472
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "drifted",
+  "syllable": "ed",
+  "t0": 22.472,
+  "t1": 22.839
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "snow",
+  "syllable": "snow",
+  "t0": 22.839,
+  "t1": 23.574
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "his",
+  "syllable": "his",
+  "t0": 23.574,
+  "t1": 23.941
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "eyes",
+  "syllable": "eyes",
+  "t0": 23.941,
+  "t1": 25.78
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "as",
+  "syllable": "as",
+  "t0": 25.78,
+  "t1": 26.148
+ },
+ {
+  "verse": 1,
+  "line": 2,
+  "word": "flame",
+  "syllable": "flame",
+  "t0": 26.148,
+  "t1": 27.611
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "All",
+  "syllable": "All",
+  "t0": 27.991,
+  "t1": 28.359
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "hail",
+  "syllable": "hail",
+  "t0": 28.359,
+  "t1": 29.098
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "said",
+  "syllable": "said",
+  "t0": 29.098,
+  "t1": 29.467
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "he",
+  "syllable": "he",
+  "t0": 29.467,
+  "t1": 30.206
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "thou",
+  "syllable": "thou",
+  "t0": 30.206,
+  "t1": 30.576
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "lowly",
+  "syllable": "low",
+  "t0": 30.576,
+  "t1": 31.315
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "lowly",
+  "syllable": "ly",
+  "t0": 31.315,
+  "t1": 31.686
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "maiden",
+  "syllable": "maid",
+  "t0": 31.686,
+  "t1": 32.426
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "maiden",
+  "syllable": "en",
+  "t0": 32.426,
+  "t1": 32.797
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "Mary",
+  "syllable": "Ma",
+  "t0": 32.797,
+  "t1": 35.022
+ },
+ {
+  "verse": 1,
+  "line": 3,
+  "word": "Mary",
+  "syllable": "ry",
+  "t0": 35.022,
+  "t1": 36.5
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "Most",
+  "syllable": "Most",
+  "t0": 36.88,
+  "t1": 37.252
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "highly",
+  "syllable": "high",
+  "t0": 37.252,
+  "t1": 37.997
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "highly",
+  "syllable": "ly",
+  "t0": 37.997,
+  "t1": 38.369
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "fa",
+  "t0": 38.369,
+  "t1": 39.115
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "voured",
+  "t0": 39.115,
+  "t1": 39.487
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "lady",
+  "syllable": "la",
+  "t0": 39.487,
+  "t1": 40.607
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "lady",
+  "syllable": "dy",
+  "t0": 40.607,
+  "t1": 41.727
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "Glo",
+  "t0": 41.727,
+  "t1": 45.853
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "ri",
+  "t0": 45.853,
+  "t1": 46.238
+ },
+ {
+  "verse": 1,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "a",
+  "t0": 46.238,
+  "t1": 48.988
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "For",
+  "syllable": "For",
+  "t0": 53.742,
+  "t1": 54.106
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "known",
+  "syllable": "known",
+  "t0": 54.106,
+  "t1": 54.837
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "a",
+  "syllable": "a",
+  "t0": 54.837,
+  "t1": 55.202
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "blessed",
+  "syllable": "bless",
+  "t0": 55.202,
+  "t1": 55.933
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "blessed",
+  "syllable": "ed",
+  "t0": 55.933,
+  "t1": 56.298
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "Mother",
+  "syllable": "Mo",
+  "t0": 56.298,
+  "t1": 57.03
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "Mother",
+  "syllable": "ther",
+  "t0": 57.03,
+  "t1": 57.396
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "thou",
+  "syllable": "thou",
+  "t0": 57.396,
+  "t1": 58.494
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "shalt",
+  "syllable": "shalt",
+  "t0": 58.494,
+  "t1": 59.593
+ },
+ {
+  "verse": 2,
+  "line": 1,
+  "word": "be",
+  "syllable": "be",
+  "t0": 59.593,
+  "t1": 61.048
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "All",
+  "syllable": "All",
+  "t0": 61.428,
+  "t1": 61.795
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "generations",
+  "syllable": "ge",
+  "t0": 61.795,
+  "t1": 62.53
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "generations",
+  "syllable": "ne",
+  "t0": 62.53,
+  "t1": 62.898
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "generations",
+  "syllable": "ra",
+  "t0": 62.898,
+  "t1": 63.633
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "generations",
+  "syllable": "tions",
+  "t0": 63.633,
+  "t1": 64.001
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "laud",
+  "syllable": "laud",
+  "t0": 64.001,
+  "t1": 64.737
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "and",
+  "syllable": "and",
+  "t0": 64.737,
+  "t1": 65.106
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "honour",
+  "syllable": "ho",
+  "t0": 65.106,
+  "t1": 66.949
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "honour",
+  "syllable": "nour",
+  "t0": 66.949,
+  "t1": 67.318
+ },
+ {
+  "verse": 2,
+  "line": 2,
+  "word": "thee",
+  "syllable": "thee",
+  "t0": 67.318,
+  "t1": 68.784
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "Thy",
+  "syllable": "Thy",
+  "t0": 69.164,
+  "t1": 69.534
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "Son",
+  "syllable": "Son",
+  "t0": 69.534,
+  "t1": 70.273
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "shall",
+  "syllable": "shall",
+  "t0": 70.273,
+  "t1": 70.643
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "be",
+  "syllable": "be",
+  "t0": 70.643,
+  "t1": 71.384
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "Emmanuel",
+  "syllable": "Em",
+  "t0": 71.384,
+  "t1": 71.754
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "Emmanuel",
+  "syllable": "ma",
+  "t0": 71.754,
+  "t1": 72.495
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "Emmanuel",
+  "syllable": "nu",
+  "t0": 72.495,
+  "t1": 72.865
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "Emmanuel",
+  "syllable": "el",
+  "t0": 72.865,
+  "t1": 73.607
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "by",
+  "syllable": "by",
+  "t0": 73.607,
+  "t1": 73.978
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "seers",
+  "syllable": "seers",
+  "t0": 73.978,
+  "t1": 75.092
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "foretold",
+  "syllable": "fore",
+  "t0": 75.092,
+  "t1": 76.207
+ },
+ {
+  "verse": 2,
+  "line": 3,
+  "word": "foretold",
+  "syllable": "told",
+  "t0": 76.207,
+  "t1": 77.687
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "Most",
+  "syllable": "Most",
+  "t0": 78.067,
+  "t1": 78.439
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "highly",
+  "syllable": "high",
+  "t0": 78.439,
+  "t1": 79.184
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "highly",
+  "syllable": "ly",
+  "t0": 79.184,
+  "t1": 79.557
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "fa",
+  "t0": 79.557,
+  "t1": 80.303
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "voured",
+  "t0": 80.303,
+  "t1": 80.676
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "lady",
+  "syllable": "la",
+  "t0": 80.676,
+  "t1": 81.796
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "lady",
+  "syllable": "dy",
+  "t0": 81.796,
+  "t1": 82.917
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "Glo",
+  "t0": 82.917,
+  "t1": 87.044
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "ri",
+  "t0": 87.044,
+  "t1": 87.428
+ },
+ {
+  "verse": 2,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "a",
+  "t0": 87.428,
+  "t1": 90.178
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "Then",
+  "syllable": "Then",
+  "t0": 94.932,
+  "t1": 95.297
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "gentle",
+  "syllable": "gen",
+  "t0": 95.297,
+  "t1": 96.027
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "gentle",
+  "syllable": "tle",
+  "t0": 96.027,
+  "t1": 96.392
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "Mary",
+  "syllable": "Ma",
+  "t0": 96.392,
+  "t1": 97.123
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "Mary",
+  "syllable": "ry",
+  "t0": 97.123,
+  "t1": 97.489
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "meekly",
+  "syllable": "meek",
+  "t0": 97.489,
+  "t1": 98.22
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "meekly",
+  "syllable": "ly",
+  "t0": 98.22,
+  "t1": 98.586
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "bowed",
+  "syllable": "bowed",
+  "t0": 98.586,
+  "t1": 99.684
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "her",
+  "syllable": "her",
+  "t0": 99.684,
+  "t1": 100.784
+ },
+ {
+  "verse": 3,
+  "line": 1,
+  "word": "head",
+  "syllable": "head",
+  "t0": 100.784,
+  "t1": 102.238
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "To",
+  "syllable": "To",
+  "t0": 102.618,
+  "t1": 102.986
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "me",
+  "syllable": "me",
+  "t0": 102.986,
+  "t1": 103.72
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "be",
+  "syllable": "be",
+  "t0": 103.72,
+  "t1": 104.088
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "as",
+  "syllable": "as",
+  "t0": 104.088,
+  "t1": 104.824
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "it",
+  "syllable": "it",
+  "t0": 104.824,
+  "t1": 105.191
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "pleaseth",
+  "syllable": "plea",
+  "t0": 105.191,
+  "t1": 105.928
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "pleaseth",
+  "syllable": "seth",
+  "t0": 105.928,
+  "t1": 106.296
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "God",
+  "syllable": "God",
+  "t0": 106.296,
+  "t1": 108.139
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "she",
+  "syllable": "she",
+  "t0": 108.139,
+  "t1": 108.508
+ },
+ {
+  "verse": 3,
+  "line": 2,
+  "word": "said",
+  "syllable": "said",
+  "t0": 108.508,
+  "t1": 109.974
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "My",
+  "syllable": "My",
+  "t0": 110.354,
+  "t1": 110.724
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "soul",
+  "syllable": "soul",
+  "t0": 110.724,
+  "t1": 111.464
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "shall",
+  "syllable": "shall",
+  "t0": 111.464,
+  "t1": 111.834
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "laud",
+  "syllable": "laud",
+  "t0": 111.834,
+  "t1": 112.574
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "and",
+  "syllable": "and",
+  "t0": 112.574,
+  "t1": 112.944
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "magnify",
+  "syllable": "mag",
+  "t0": 112.944,
+  "t1": 113.685
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "magnify",
+  "syllable": "ni",
+  "t0": 113.685,
+  "t1": 114.056
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "magnify",
+  "syllable": "fy",
+  "t0": 114.056,
+  "t1": 114.797
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "His",
+  "syllable": "His",
+  "t0": 114.797,
+  "t1": 115.168
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "holy",
+  "syllable": "ho",
+  "t0": 115.168,
+  "t1": 116.282
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "holy",
+  "syllable": "ly",
+  "t0": 116.282,
+  "t1": 117.397
+ },
+ {
+  "verse": 3,
+  "line": 3,
+  "word": "Name",
+  "syllable": "Name",
+  "t0": 117.397,
+  "t1": 118.877
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "Most",
+  "syllable": "Most",
+  "t0": 119.257,
+  "t1": 119.629
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "highly",
+  "syllable": "high",
+  "t0": 119.629,
+  "t1": 120.375
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "highly",
+  "syllable": "ly",
+  "t0": 120.375,
+  "t1": 120.747
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "fa",
+  "t0": 120.747,
+  "t1": 121.493
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "voured",
+  "t0": 121.493,
+  "t1": 121.866
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "lady",
+  "syllable": "la",
+  "t0": 121.866,
+  "t1": 122.986
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "lady",
+  "syllable": "dy",
+  "t0": 122.986,
+  "t1": 124.107
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "Glo",
+  "t0": 124.107,
+  "t1": 128.234
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "ri",
+  "t0": 128.234,
+  "t1": 128.619
+ },
+ {
+  "verse": 3,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "a",
+  "t0": 128.619,
+  "t1": 131.368
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "Of",
+  "syllable": "Of",
+  "t0": 136.122,
+  "t1": 136.487
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "her",
+  "syllable": "her",
+  "t0": 136.487,
+  "t1": 137.217
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "Emmanuel",
+  "syllable": "Em",
+  "t0": 137.217,
+  "t1": 137.582
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "Emmanuel",
+  "syllable": "ma",
+  "t0": 137.582,
+  "t1": 138.313
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "Emmanuel",
+  "syllable": "nu",
+  "t0": 138.313,
+  "t1": 138.679
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "Emmanuel",
+  "syllable": "el",
+  "t0": 138.679,
+  "t1": 139.41
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "the",
+  "syllable": "the",
+  "t0": 139.41,
+  "t1": 139.776
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "Christ",
+  "syllable": "Christ",
+  "t0": 139.776,
+  "t1": 140.875
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "was",
+  "syllable": "was",
+  "t0": 140.875,
+  "t1": 141.974
+ },
+ {
+  "verse": 4,
+  "line": 1,
+  "word": "born",
+  "syllable": "born",
+  "t0": 141.974,
+  "t1": 143.429
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "In",
+  "syllable": "In",
+  "t0": 143.809,
+  "t1": 144.176
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "Bethlehem",
+  "syllable": "Beth",
+  "t0": 144.176,
+  "t1": 144.911
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "Bethlehem",
+  "syllable": "le",
+  "t0": 144.911,
+  "t1": 145.278
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "Bethlehem",
+  "syllable": "hem",
+  "t0": 145.278,
+  "t1": 146.014
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "all",
+  "syllable": "all",
+  "t0": 146.014,
+  "t1": 146.382
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "on",
+  "syllable": "on",
+  "t0": 146.382,
+  "t1": 147.118
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "a",
+  "syllable": "a",
+  "t0": 147.118,
+  "t1": 147.486
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "Christmas",
+  "syllable": "Christ",
+  "t0": 147.486,
+  "t1": 149.329
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "Christmas",
+  "syllable": "mas",
+  "t0": 149.329,
+  "t1": 149.698
+ },
+ {
+  "verse": 4,
+  "line": 2,
+  "word": "morn",
+  "syllable": "morn",
+  "t0": 149.698,
+  "t1": 151.165
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "And",
+  "syllable": "And",
+  "t0": 151.545,
+  "t1": 151.914
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "Christian",
+  "syllable": "Chris",
+  "t0": 151.914,
+  "t1": 152.654
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "Christian",
+  "syllable": "tian",
+  "t0": 152.654,
+  "t1": 153.024
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "folk",
+  "syllable": "folk",
+  "t0": 153.024,
+  "t1": 153.764
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "throughout",
+  "syllable": "through",
+  "t0": 153.764,
+  "t1": 154.134
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "throughout",
+  "syllable": "out",
+  "t0": 154.134,
+  "t1": 154.875
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "the",
+  "syllable": "the",
+  "t0": 154.875,
+  "t1": 155.246
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "world",
+  "syllable": "world",
+  "t0": 155.246,
+  "t1": 155.988
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "will",
+  "syllable": "will",
+  "t0": 155.988,
+  "t1": 156.359
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "ever",
+  "syllable": "e",
+  "t0": 156.359,
+  "t1": 157.472
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "ever",
+  "syllable": "ver",
+  "t0": 157.472,
+  "t1": 158.587
+ },
+ {
+  "verse": 4,
+  "line": 3,
+  "word": "say",
+  "syllable": "say",
+  "t0": 158.587,
+  "t1": 160.067
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "Most",
+  "syllable": "Most",
+  "t0": 160.447,
+  "t1": 160.82
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "highly",
+  "syllable": "high",
+  "t0": 160.82,
+  "t1": 161.565
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "highly",
+  "syllable": "ly",
+  "t0": 161.565,
+  "t1": 161.938
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "fa",
+  "t0": 161.938,
+  "t1": 162.683
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "favoured",
+  "syllable": "voured",
+  "t0": 162.683,
+  "t1": 163.056
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "lady",
+  "syllable": "la",
+  "t0": 163.056,
+  "t1": 164.176
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "lady",
+  "syllable": "dy",
+  "t0": 164.176,
+  "t1": 165.297
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "Glo",
+  "t0": 165.297,
+  "t1": 169.424
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "ri",
+  "t0": 169.424,
+  "t1": 169.809
+ },
+ {
+  "verse": 4,
+  "line": 4,
+  "word": "Gloria",
+  "syllable": "a",
+  "t0": 169.809,
+  "t1": 172.585
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "Most",
+  "syllable": "Most",
+  "t0": 172.965,
+  "t1": 173.346
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "highly",
+  "syllable": "high",
+  "t0": 173.346,
+  "t1": 174.079
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "highly",
+  "syllable": "ly",
+  "t0": 174.079,
+  "t1": 174.451
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "favoured",
+  "syllable": "fa",
+  "t0": 174.451,
+  "t1": 175.203
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "favoured",
+  "syllable": "voured",
+  "t0": 175.203,
+  "t1": 175.584
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "lady",
+  "syllable": "la",
+  "t0": 175.584,
+  "t1": 176.748
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "lady",
+  "syllable": "dy",
+  "t0": 176.748,
+  "t1": 177.943
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "Gloria",
+  "syllable": "Glo",
+  "t0": 177.943,
+  "t1": 182.941
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "Gloria",
+  "syllable": "ri",
+  "t0": 182.941,
+  "t1": 183.468
+ },
+ {
+  "verse": 5,
+  "line": 1,
+  "word": "Gloria",
+  "syllable": "a",
+  "t0": 183.468,
+  "t1": 187.366
+ }
+]
