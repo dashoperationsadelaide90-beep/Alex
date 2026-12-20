@@ -5,8 +5,12 @@ Tune and words are in the public domain; the arrangement (fingerpicked guitar, f
 
 | File | What it is |
 |---|---|
-| `the-angel-gabriel_acoustic.mp3` | Instrumental, four verses + closing "Gloria" (3:16) |
-| `the-angel-gabriel_singalong_720p.mp4` | Sing-along video: paintings of the Annunciation and Nativity, lyrics light up in time |
+| `the-angel-gabriel_with-voice.mp3` | The carol sung by a female voice over the acoustic arrangement (3:16) |
+| `the-angel-gabriel_with-voice_singalong_720p.mp4` | The sung version as a video with paintings and lyrics |
+| `the-angel-gabriel_acoustic.mp3` | Instrumental, the instruments play the tune |
+| `the-angel-gabriel_accompaniment-for-singer.mp3` | Backing track only (no tune), for a live singer |
+| `the-angel-gabriel_voice-only.mp3` | The sung voice on its own |
+| `the-angel-gabriel_singalong_720p.mp4` | Instrumental sing-along video: paintings of the Annunciation and Nativity, lyrics light up in time |
 | `LYRICS.md` | The four verses |
 | `the-angel-gabriel_acoustic.mid` | The arrangement as MIDI |
 | `line_timings.json`, `syllable_timings.json` | When each line / syllable is sung |
@@ -24,5 +28,16 @@ python3 scripts/carol_render.py line_timings.json paintings 195.7 | ffmpeg -f ra
   -s 1280x720 -r 25 -i - -i the-angel-gabriel_acoustic.mp3 -vf ass=carol.ass -shortest out.mp4
 ```
 
-`score.json` is the vocal line (each syllable on its note) in the format used by the open
-SoulX-Singer singing-voice model, ready for adding a sung vocal.
+## The voice
+
+The voice is synthetic: the open singing-voice model SoulX-Singer (Apache-2.0) sings
+`vocal_score.json` (every syllable on its note) in the voice of the model's own English
+example singer. It is not a recording of a real person singing this carol.
+
+```bash
+python3 scripts/carol_make_midi.py acc.mid timing.json 0 vocal           # backing without the tune
+python3 scripts/carol_sing.py --repo SoulX-Singer --model model.pt --prompt_wav en_prompt.mp3 \
+  --prompt_meta en_prompt.json --target_meta vocal_score.json --segdir segs --tag sylA --out all.wav
+python3 scripts/carol_check_vocal.py segs vocal_score.json whisper-small-en   # pitch + word check
+python3 scripts/carol_mix_vocal.py vocal_score.json segs vocal_takes.json acc.wav mix.wav
+```

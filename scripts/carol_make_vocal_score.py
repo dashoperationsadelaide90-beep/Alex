@@ -4,16 +4,16 @@ Reads the note timings written by carol_make_midi.py and writes
   * a singing-synthesis score in the SoulX-Singer metadata format (one segment per sung line),
   * a plain per-syllable timing list (for a karaoke-style lyric video).
 
-Usage: carol_make_vocal_score.py line_timings.json out_score.json out_syllables.json [word|syllable]
+Usage: carol_make_vocal_score.py line_timings.json out_score.json out_syllables.json [syllable|word]
 
-"word" mode (default) gives the model whole words, repeated on each note the word covers,
-which is how the model was trained.  "syllable" mode pins each syllable to its own note.
+"syllable" mode (default) pins each syllable to its own note; in tests it gave clearer words.
+"word" mode gives the model whole words, repeated on each note the word covers.
 """
 import json
 import sys
 
 TIMING, OUT_SCORE, OUT_SYL = sys.argv[1], sys.argv[2], sys.argv[3]
-MODE = sys.argv[4] if len(sys.argv) > 4 else "word"
+MODE = sys.argv[4] if len(sys.argv) > 4 else "syllable"
 
 # Syllables are joined with "-", a "~" after a syllable is one more slurred note on it.
 REFRAIN = "Most high-ly fa-voured la-dy Glo~~~~~-ri-a"

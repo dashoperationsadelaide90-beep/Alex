@@ -7,10 +7,10 @@
    20723
   ],
   "duration": "0.300 0.365 0.728 0.364 0.728 0.364 0.729 0.365 1.095 1.096 1.449 0.830",
-  "text": "<SP> The angel angel Gabriel Gabriel Gabriel from heaven heaven came <SP>",
-  "phoneme": "<SP> en_DH-IY0 en_EY1-N-JH-AH0-L en_EY1-N-JH-AH0-L en_G-EY1-B-R-IY0-AH0-L en_G-EY1-B-R-IY0-AH0-L en_G-EY1-B-R-IY0-AH0-L en_F-R-AH1-M en_HH-EH1-V-AH0-N en_HH-EH1-V-AH0-N en_K-EY1-M <SP>",
+  "text": "<SP> The an gel Ga bri el from hea ven came <SP>",
+  "phoneme": "<SP> en_DH-IY0 en_EY1-N en_JH-AH0-L en_G-EY1 en_B-R-IY0 en_AH0-L en_F-R-AH1-M en_HH-EH1 en_V-AH0-N en_K-EY1-M <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 71 64 0",
-  "note_type": "1 2 2 3 2 3 3 2 2 3 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v1_l2",
@@ -20,10 +20,10 @@
    28441
   ],
   "duration": "0.300 0.366 0.733 0.367 0.733 0.367 0.735 0.367 1.839 0.368 1.463 0.830",
-  "text": "<SP> His wings as drifted drifted snow his eyes as flame <SP>",
-  "phoneme": "<SP> en_HH-IH1-Z en_W-IH1-NG-Z en_AE1-Z en_D-R-IH1-F-T-IH0-D en_D-R-IH1-F-T-IH0-D en_S-N-OW1 en_HH-IH1-Z en_AY1-Z en_AE1-Z en_F-L-EY1-M <SP>",
+  "text": "<SP> His wings as drift ed snow his eyes as flame <SP>",
+  "phoneme": "<SP> en_HH-IH1-Z en_W-IH1-NG-Z en_AE1-Z en_D-R-IH1-F en_T-IH0-D en_S-N-OW1 en_HH-IH1-Z en_AY1-Z en_AE1-Z en_F-L-EY1-M <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 67 69 0",
-  "note_type": "1 2 2 2 2 3 2 2 2 2 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v1_l3",
@@ -33,10 +33,10 @@
    37330
   ],
   "duration": "0.300 0.368 0.739 0.369 0.739 0.370 0.739 0.371 0.740 0.371 1.112 1.113 1.478 0.830",
-  "text": "<SP> All hail said he thou lowly lowly maiden maiden Mary Mary Mary <SP>",
-  "phoneme": "<SP> en_AO1-L en_HH-EY1-L en_S-EH1-D en_HH-IY1 en_DH-AW1 en_L-OW1-L-IY0 en_L-OW1-L-IY0 en_M-EY1-D-AH0-N en_M-EY1-D-AH0-N en_M-EH1-R-IY0 en_M-EH1-R-IY0 en_M-EH1-R-IY0 <SP>",
+  "text": "<SP> All hail said he thou low ly maid en Ma Ma ry <SP>",
+  "phoneme": "<SP> en_AO1-L en_HH-EY1-L en_S-EH1-D en_HH-IY1 en_DH-AW1 en_L-OW1 en_L-IY0 en_M-EY1 en_D-AH0-N en_M-EH1 en_M-EH1 en_R-IY0 <SP>",
   "note_pitch": "0 72 72 74 72 71 72 74 76 76 74 72 71 0",
-  "note_type": "1 2 2 2 2 2 2 3 2 3 2 3 3 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 3 2 1"
  },
  {
   "index": "v1_l4",
@@ -46,10 +46,10 @@
    49818
   ],
   "duration": "0.300 0.372 0.745 0.372 0.746 0.372 1.120 1.120 0.748 0.374 0.374 0.374 0.375 1.881 0.385 2.750 0.830",
-  "text": "<SP> Most highly highly favoured favoured lady lady Gloria Gloria Gloria Gloria Gloria Gloria Gloria Gloria <SP>",
-  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1-L-IY0 en_HH-AY1-L-IY0 en_F-EY1-V-ER0-D en_F-EY1-V-ER0-D en_L-EY1-D-IY0 en_L-EY1-D-IY0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 <SP>",
+  "text": "<SP> Most high ly fa voured la dy Glo Glo Glo Glo Glo Glo ri a <SP>",
+  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1 en_L-IY0 en_F-EY1 en_V-ER0-D en_L-EY1 en_D-IY0 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_R-IY0 en_AH0 <SP>",
   "note_pitch": "0 72 74 72 71 69 71 64 69 71 72 71 72 69 67 69 0",
-  "note_type": "1 2 2 3 2 3 2 3 2 3 3 3 3 3 3 3 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 3 3 3 3 3 2 2 1"
  },
  {
   "index": "v2_l1",
@@ -59,10 +59,10 @@
    61878
   ],
   "duration": "0.300 0.364 0.731 0.365 0.731 0.365 0.732 0.366 1.098 1.099 1.455 0.830",
-  "text": "<SP> For known a blessed blessed Mother Mother thou shalt be <SP>",
-  "phoneme": "<SP> en_F-AO1-R en_N-OW1-N en_AH0 en_B-L-EH1-S-AH0-D en_B-L-EH1-S-AH0-D en_M-AH1-DH-ER0 en_M-AH1-DH-ER0 en_DH-AW1 en_SH-AE1-L-T en_B-IY1 <SP>",
+  "text": "<SP> For known a bless ed Mo ther thou shalt be <SP>",
+  "phoneme": "<SP> en_F-AO1-R en_N-OW1-N en_AH0 en_B-L-EH1 en_S-AH0-D en_M-AH1 en_DH-ER0 en_DH-AW1 en_SH-AE1-L-T en_B-IY1 <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 71 64 0",
-  "note_type": "1 2 2 2 2 3 2 3 2 2 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v2_l2",
@@ -72,10 +72,10 @@
    69614
   ],
   "duration": "0.300 0.367 0.735 0.368 0.735 0.368 0.736 0.369 1.843 0.369 1.466 0.830",
-  "text": "<SP> All generations generations generations generations laud and honour honour thee <SP>",
-  "phoneme": "<SP> en_AO1-L en_JH-EH2-N-ER0-R-EY1-SH-AH0-N-Z en_JH-EH2-N-ER0-R-EY1-SH-AH0-N-Z en_JH-EH2-N-ER0-R-EY1-SH-AH0-N-Z en_JH-EH2-N-ER0-R-EY1-SH-AH0-N-Z en_L-AO1-D en_AE1-N-D en_AA1-N-ER0 en_AA1-N-ER0 en_DH-IY1 <SP>",
+  "text": "<SP> All ge ne ra tions laud and ho nour thee <SP>",
+  "phoneme": "<SP> en_AO1-L en_JH-EH2 en_N-ER0 en_R-EY1 en_SH-AH0-N-Z en_L-AO1-D en_AE1-N-D en_AA1 en_N-ER0 en_DH-IY1 <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 67 69 0",
-  "note_type": "1 2 2 3 3 3 2 2 2 3 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v2_l3",
@@ -85,10 +85,10 @@
    78517
   ],
   "duration": "0.300 0.370 0.739 0.370 0.741 0.370 0.741 0.370 0.742 0.371 1.114 1.115 1.480 0.830",
-  "text": "<SP> Thy Son shall be Emmanuel Emmanuel Emmanuel Emmanuel by seers foretold foretold <SP>",
-  "phoneme": "<SP> en_DH-AY1 en_S-AH1-N en_SH-AE1-L en_B-IY1 en_IH0-M-AE1-N-Y-UW0-AH0-L en_IH0-M-AE1-N-Y-UW0-AH0-L en_IH0-M-AE1-N-Y-UW0-AH0-L en_IH0-M-AE1-N-Y-UW0-AH0-L en_B-AY1 en_S-IY1-R-Z en_F-AO0-R-T-OW1-L-D en_F-AO0-R-T-OW1-L-D <SP>",
+  "text": "<SP> Thy Son shall be Em ma nu el by seers fore told <SP>",
+  "phoneme": "<SP> en_DH-AY1 en_S-AH1-N en_SH-AE1-L en_B-IY1 en_IH0 en_M-AE1 en_N-Y-UW0 en_AH0-L en_B-AY1 en_S-IY1-R-Z en_F-AO0-R en_T-OW1-L-D <SP>",
   "note_pitch": "0 72 72 74 72 71 72 74 76 76 74 72 71 0",
-  "note_type": "1 2 2 2 2 2 3 3 3 2 2 2 3 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v2_l4",
@@ -98,10 +98,10 @@
    91008
   ],
   "duration": "0.300 0.372 0.745 0.373 0.746 0.373 1.120 1.121 0.748 0.374 0.374 0.374 0.375 1.882 0.384 2.750 0.830",
-  "text": "<SP> Most highly highly favoured favoured lady lady Gloria Gloria Gloria Gloria Gloria Gloria Gloria Gloria <SP>",
-  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1-L-IY0 en_HH-AY1-L-IY0 en_F-EY1-V-ER0-D en_F-EY1-V-ER0-D en_L-EY1-D-IY0 en_L-EY1-D-IY0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 <SP>",
+  "text": "<SP> Most high ly fa voured la dy Glo Glo Glo Glo Glo Glo ri a <SP>",
+  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1 en_L-IY0 en_F-EY1 en_V-ER0-D en_L-EY1 en_D-IY0 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_R-IY0 en_AH0 <SP>",
   "note_pitch": "0 72 74 72 71 69 71 64 69 71 72 71 72 69 67 69 0",
-  "note_type": "1 2 2 3 2 3 2 3 2 3 3 3 3 3 3 3 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 3 3 3 3 3 2 2 1"
  },
  {
   "index": "v3_l1",
@@ -111,10 +111,10 @@
    103068
   ],
   "duration": "0.300 0.365 0.730 0.365 0.731 0.366 0.731 0.366 1.098 1.100 1.454 0.830",
-  "text": "<SP> Then gentle gentle Mary Mary meekly meekly bowed her head <SP>",
-  "phoneme": "<SP> en_DH-EH1-N en_JH-EH1-N-T-AH0-L en_JH-EH1-N-T-AH0-L en_M-EH1-R-IY0 en_M-EH1-R-IY0 en_M-IY1-K-L-IY0 en_M-IY1-K-L-IY0 en_B-AW1-D en_HH-ER1 en_HH-EH1-D <SP>",
+  "text": "<SP> Then gen tle Ma ry meek ly bowed her head <SP>",
+  "phoneme": "<SP> en_DH-EH1-N en_JH-EH1-N en_T-AH0-L en_M-EH1 en_R-IY0 en_M-IY1-K en_L-IY0 en_B-AW1-D en_HH-ER1 en_HH-EH1-D <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 71 64 0",
-  "note_type": "1 2 2 3 2 3 2 3 2 2 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v3_l2",
@@ -124,10 +124,10 @@
    110804
   ],
   "duration": "0.300 0.368 0.734 0.368 0.736 0.367 0.737 0.368 1.843 0.369 1.466 0.830",
-  "text": "<SP> To me be as it pleaseth pleaseth God she said <SP>",
-  "phoneme": "<SP> en_T-UW1 en_M-IY1 en_B-IY1 en_AE1-Z en_IH1-T en_P-L-IY1-Z-AH0-TH en_P-L-IY1-Z-AH0-TH en_G-AA1-D en_SH-IY1 en_S-EH1-D <SP>",
+  "text": "<SP> To me be as it plea seth God she said <SP>",
+  "phoneme": "<SP> en_T-UW1 en_M-IY1 en_B-IY1 en_AE1-Z en_IH1-T en_P-L-IY1 en_Z-AH0-TH en_G-AA1-D en_SH-IY1 en_S-EH1-D <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 67 69 0",
-  "note_type": "1 2 2 2 2 2 2 3 2 2 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v3_l3",
@@ -137,10 +137,10 @@
    119707
   ],
   "duration": "0.300 0.370 0.740 0.370 0.740 0.370 0.741 0.371 0.741 0.371 1.114 1.115 1.480 0.830",
-  "text": "<SP> My soul shall laud and magnify magnify magnify His holy holy Name <SP>",
-  "phoneme": "<SP> en_M-AY1 en_S-OW1-L en_SH-AE1-L en_L-AO1-D en_AE1-N-D en_M-AE1-G-N-AH0-F-AY2 en_M-AE1-G-N-AH0-F-AY2 en_M-AE1-G-N-AH0-F-AY2 en_HH-IH1-Z en_HH-OW1-L-IY0 en_HH-OW1-L-IY0 en_N-EY1-M <SP>",
+  "text": "<SP> My soul shall laud and mag ni fy His ho ly Name <SP>",
+  "phoneme": "<SP> en_M-AY1 en_S-OW1-L en_SH-AE1-L en_L-AO1-D en_AE1-N-D en_M-AE1-G en_N-AH0 en_F-AY2 en_HH-IH1-Z en_HH-OW1 en_L-IY0 en_N-EY1-M <SP>",
   "note_pitch": "0 72 72 74 72 71 72 74 76 76 74 72 71 0",
-  "note_type": "1 2 2 2 2 2 2 3 3 2 2 3 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v3_l4",
@@ -150,10 +150,10 @@
    132198
   ],
   "duration": "0.300 0.372 0.746 0.372 0.746 0.373 1.120 1.121 0.748 0.374 0.374 0.375 0.374 1.882 0.385 2.749 0.830",
-  "text": "<SP> Most highly highly favoured favoured lady lady Gloria Gloria Gloria Gloria Gloria Gloria Gloria Gloria <SP>",
-  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1-L-IY0 en_HH-AY1-L-IY0 en_F-EY1-V-ER0-D en_F-EY1-V-ER0-D en_L-EY1-D-IY0 en_L-EY1-D-IY0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 <SP>",
+  "text": "<SP> Most high ly fa voured la dy Glo Glo Glo Glo Glo Glo ri a <SP>",
+  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1 en_L-IY0 en_F-EY1 en_V-ER0-D en_L-EY1 en_D-IY0 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_R-IY0 en_AH0 <SP>",
   "note_pitch": "0 72 74 72 71 69 71 64 69 71 72 71 72 69 67 69 0",
-  "note_type": "1 2 2 3 2 3 2 3 2 3 3 3 3 3 3 3 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 3 3 3 3 3 2 2 1"
  },
  {
   "index": "v4_l1",
@@ -163,10 +163,10 @@
    144259
   ],
   "duration": "0.300 0.365 0.730 0.365 0.731 0.366 0.731 0.366 1.099 1.099 1.455 0.830",
-  "text": "<SP> Of her Emmanuel Emmanuel Emmanuel Emmanuel the Christ was born <SP>",
-  "phoneme": "<SP> en_AH1-V en_HH-ER1 en_IH0-M-AE1-N-Y-UW0-AH0-L en_IH0-M-AE1-N-Y-UW0-AH0-L en_IH0-M-AE1-N-Y-UW0-AH0-L en_IH0-M-AE1-N-Y-UW0-AH0-L en_DH-AH0 en_K-R-AY1-S-T en_W-AA1-Z en_B-AO1-R-N <SP>",
+  "text": "<SP> Of her Em ma nu el the Christ was born <SP>",
+  "phoneme": "<SP> en_AH1-V en_HH-ER1 en_IH0 en_M-AE1 en_N-Y-UW0 en_AH0-L en_DH-AH0 en_K-R-AY1-S-T en_W-AA1-Z en_B-AO1-R-N <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 71 64 0",
-  "note_type": "1 2 2 2 3 3 3 2 2 2 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v4_l2",
@@ -176,10 +176,10 @@
    151995
   ],
   "duration": "0.300 0.367 0.735 0.367 0.736 0.368 0.736 0.368 1.843 0.369 1.467 0.830",
-  "text": "<SP> In Bethlehem Bethlehem Bethlehem all on a Christmas Christmas morn <SP>",
-  "phoneme": "<SP> en_IH1-N en_B-EH1-TH-L-IH0-HH-EH2-M en_B-EH1-TH-L-IH0-HH-EH2-M en_B-EH1-TH-L-IH0-HH-EH2-M en_AO1-L en_AA1-N en_AH0 en_K-R-IH1-S-M-AH0-S en_K-R-IH1-S-M-AH0-S en_M-AO1-R-N <SP>",
+  "text": "<SP> In Beth le hem all on a Christ mas morn <SP>",
+  "phoneme": "<SP> en_IH1-N en_B-EH1-TH en_L-IH0 en_HH-EH2-M en_AO1-L en_AA1-N en_AH0 en_K-R-IH1-S en_M-AH0-S en_M-AO1-R-N <SP>",
   "note_pitch": "0 64 69 72 71 74 72 71 69 67 69 0",
-  "note_type": "1 2 2 3 3 2 2 2 2 3 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v4_l3",
@@ -189,10 +189,10 @@
    160897
   ],
   "duration": "0.300 0.369 0.740 0.370 0.740 0.370 0.741 0.371 0.742 0.371 1.113 1.115 1.480 0.830",
-  "text": "<SP> And Christian Christian folk throughout throughout the world will ever ever say <SP>",
-  "phoneme": "<SP> en_AE1-N-D en_K-R-IH1-S-CH-AH0-N en_K-R-IH1-S-CH-AH0-N en_F-OW1-K en_TH-R-UW0-AW1-T en_TH-R-UW0-AW1-T en_DH-AH0 en_W-ER1-L-D en_W-IH1-L en_EH1-V-ER0 en_EH1-V-ER0 en_S-EY1 <SP>",
+  "text": "<SP> And Chris tian folk through out the world will e ver say <SP>",
+  "phoneme": "<SP> en_AE1-N-D en_K-R-IH1-S en_CH-AH0-N en_F-OW1-K en_TH-R-UW0 en_AW1-T en_DH-AH0 en_W-ER1-L-D en_W-IH1-L en_EH1 en_V-ER0 en_S-EY1 <SP>",
   "note_pitch": "0 72 72 74 72 71 72 74 76 76 74 72 71 0",
-  "note_type": "1 2 2 3 2 2 3 2 2 2 2 3 2 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 2 2 1"
  },
  {
   "index": "v4_l4",
@@ -202,10 +202,10 @@
    173415
   ],
   "duration": "0.300 0.373 0.745 0.373 0.745 0.373 1.120 1.121 0.748 0.374 0.375 0.374 0.374 1.882 0.385 2.776 0.830",
-  "text": "<SP> Most highly highly favoured favoured lady lady Gloria Gloria Gloria Gloria Gloria Gloria Gloria Gloria <SP>",
-  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1-L-IY0 en_HH-AY1-L-IY0 en_F-EY1-V-ER0-D en_F-EY1-V-ER0-D en_L-EY1-D-IY0 en_L-EY1-D-IY0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 <SP>",
+  "text": "<SP> Most high ly fa voured la dy Glo Glo Glo Glo Glo Glo ri a <SP>",
+  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1 en_L-IY0 en_F-EY1 en_V-ER0-D en_L-EY1 en_D-IY0 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_R-IY0 en_AH0 <SP>",
   "note_pitch": "0 72 74 72 71 69 71 64 69 71 72 71 72 69 67 69 0",
-  "note_type": "1 2 2 3 2 3 2 3 2 3 3 3 3 3 3 3 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 3 3 3 3 3 2 2 1"
  },
  {
   "index": "v5_l1",
@@ -215,9 +215,9 @@
    188196
   ],
   "duration": "0.300 0.381 0.733 0.372 0.752 0.381 1.164 1.195 0.824 0.423 0.432 0.441 0.450 2.428 0.527 3.898 0.830",
-  "text": "<SP> Most highly highly favoured favoured lady lady Gloria Gloria Gloria Gloria Gloria Gloria Gloria Gloria <SP>",
-  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1-L-IY0 en_HH-AY1-L-IY0 en_F-EY1-V-ER0-D en_F-EY1-V-ER0-D en_L-EY1-D-IY0 en_L-EY1-D-IY0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 en_G-L-AO1-R-IY0-AH0 <SP>",
+  "text": "<SP> Most high ly fa voured la dy Glo Glo Glo Glo Glo Glo ri a <SP>",
+  "phoneme": "<SP> en_M-OW1-S-T en_HH-AY1 en_L-IY0 en_F-EY1 en_V-ER0-D en_L-EY1 en_D-IY0 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_G-L-AO1 en_R-IY0 en_AH0 <SP>",
   "note_pitch": "0 72 74 72 71 69 71 64 69 71 72 71 72 69 67 69 0",
-  "note_type": "1 2 2 3 2 3 2 3 2 3 3 3 3 3 3 3 1"
+  "note_type": "1 2 2 2 2 2 2 2 2 3 3 3 3 3 2 2 1"
  }
 ]

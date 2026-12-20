@@ -3,7 +3,8 @@
 Melody: traditional Basque carol, read from the 1922 Pettman edition (A minor, 9/8 and 12/8).
 Harmony and arrangement: written here (fingerpicked guitar, flute, cello).
 
-Usage: carol_make_midi.py out.mid timing.json
+Usage: carol_make_midi.py out.mid timing.json [transpose_semitones] [vocal]
+"vocal" leaves the tune to a singer: the lead instruments stop doubling the melody in the verses.
 timing.json gets the start/end time (seconds) of every sung line and of every melody note,
 for the lyric video and the vocal score.
 """
@@ -14,6 +15,8 @@ import sys
 import mido
 
 OUT_MID, OUT_JSON = sys.argv[1], sys.argv[2]
+TRANSPOSE = int(sys.argv[3]) if len(sys.argv) > 3 else 0
+VOCAL = len(sys.argv) > 4 and sys.argv[4] == "vocal"
 TPQ = 480
 E8 = TPQ // 2                      # ticks per eighth note
 BASE_BPM = 55.0                    # dotted-quarter beats per minute ("smoothly and not too fast")
@@ -24,7 +27,7 @@ N = {n: i for i, n in enumerate(["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#"
 
 def p(name):
     """'A4' -> MIDI number (C4 = 60)."""
-    return 12 * (int(name[-1]) + 1) + N[name[:-1]]
+    return 12 * (int(name[-1]) + 1) + N[name[:-1]] + TRANSPOSE
 
 
 # ---- the tune: (pitch, length in eighths, syllable or None for a slurred continuation) ----
@@ -182,13 +185,22 @@ VERSE_PLAN = [
     dict(lead=CH_CELLO, octave=-1, lvl=1.12, gtr=0.84, cello=0, pad=0),        # 3: cello sings, quiet
     dict(lead=CH_FLUTE, octave=0, lvl=1.0, gtr=1.05, cello=1.0, pad=1.0),      # 4: everyone
 ]
+if VOCAL:               # the singer has the tune; instruments accompany
+    VERSE_PLAN = [
+        dict(lead=None, lvl=0, gtr=0.92, cello=0, pad=0),                           # 1: voice + guitar
+        dict(lead=None, lvl=0, gtr=0.95, cello=0.85, pad=0),                        # 2: + cello bass
+        dict(lead=None, lvl=0, gtr=0.86, cello=0, pad=0.8),                         # 3: + soft strings
+        dict(lead=CH_FLUTE, octave=0, lvl=0.5, gtr=1.0, cello=0.95, pad=0.9),       # 4: all, flute shadows the voice
+    ]
 INTER_CH = [["Am", "C", "F", "G"]]
 
 for vi, plan in enumerate(VERSE_PLAN):
     s = section(f"verse{vi + 1}", sum(BAR_LEN))
     guitar_bars(s, CHORDS, level=plan["gtr"])
-    starts = dict(melody(s, plan["lead"], range(9), octave=plan["octave"], level=plan["lvl"], with_pickup=PICKUP[0]))
-    if plan["lead"] == CH_FLUTE and vi == 3:           # last verse: second guitar doubles the tune softly
+    starts = {bi: s + sum(BAR_LEN[:bi]) for bi in range(9)}
+    if plan["lead"] is not None:
+        melody(s, plan["lead"], range(9), octave=plan["octave"], level=plan["lvl"], with_pickup=PICKUP[0])
+    if plan["lead"] == CH_FLUTE and vi == 3 and not VOCAL:           # last verse: second guitar doubles the tune softly
         melody(s, CH_LEAD_GTR, range(9), level=0.9, with_pickup=PICKUP[0])
     if plan["cello"]:
         cello_bass(s, CHORDS, level=plan["cello"])
@@ -210,8 +222,9 @@ for vi, plan in enumerate(VERSE_PLAN):
 # ---------- tag: the last line once more, slowing down ----------
 s = section("tag", 12 + 12 + 9 + 12)
 guitar_bars(s, [CHORDS[6], CHORDS[7]], level=0.78)
-starts = dict(melody(s, CH_LEAD_GTR, [6, 7, 8], level=1.22, with_pickup="C5"))
-melody(s + 12, CH_FLUTE, [7, 8], level=0.8)
+if not VOCAL:
+    melody(s, CH_LEAD_GTR, [6, 7, 8], level=1.22, with_pickup="C5")
+melody(s + 12, CH_FLUTE, [7, 8], level=0.5 if VOCAL else 0.8)
 cello_bass(s + 12, [CHORDS[7]], level=0.8)
 record_tune(5, s, [6, 7, 8], "C5")
 timing["lines"].append({"verse": 5, "line": 1, "t0_e8": s - 1, "t1_e8": s + 12 + 12 + 8})
