@@ -39,5 +39,6 @@ python3 scripts/carol_make_midi.py acc.mid timing.json 0 vocal           # backi
 python3 scripts/carol_sing.py --repo SoulX-Singer --model model.pt --prompt_wav en_prompt.mp3 \
   --prompt_meta en_prompt.json --target_meta vocal_score.json --segdir segs --tag sylA --out all.wav
 python3 scripts/carol_check_vocal.py segs vocal_score.json whisper-small-en   # pitch + word check
-python3 scripts/carol_mix_vocal.py vocal_score.json segs vocal_takes.json acc.wav mix.wav
+python3 scripts/carol_tune_vocal.py vocal_score.json segs vocal_takes.json segs_tuned       # pitch correction
+python3 scripts/carol_mix_vocal.py vocal_score.json segs_tuned vocal_takes.json acc.wav mix.wav
 ```
